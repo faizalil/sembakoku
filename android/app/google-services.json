@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "216820372474",
+    "project_id": "sembakoku-ef2e6",
+    "storage_bucket": "sembakoku-ef2e6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216820372474:android:064e243932a2e2c84c4a43",
+        "android_client_info": {
+          "package_name": "com.example.ppp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "216820372474-mqsct9uhgbfkcruaocd71tnl7dvabpgl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPFEhPyjlvVZcoXOlB1cLo11lU1BZ_k1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "216820372474-mqsct9uhgbfkcruaocd71tnl7dvabpgl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
